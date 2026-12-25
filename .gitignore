@@ -1,0 +1,28 @@
+# Vendor / extracted binaries & captures
+*.bin
+*.apk
+*.log
+*.log.last
+*.log.log
+*.cfa
+*.zip
+*hex*.txt
+*_packets.txt
+*_notify.txt
+
+# Local configs containing personal MAC
+wf_config.json
+
+# Local / proprietary fonts
+*.ttf
+*.otf
+*.ttc
+
+# Temp folders & caches
+wf_assets/
+digital_samples/
+cmf_preview/
+watch_backup/
+__pycache__/
+*.py[cod]
+.venv/
